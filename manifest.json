@@ -1,0 +1,22 @@
+{
+  "name": "ABC GeoJSON Map",
+  "organization": "ABC Inc.",
+  "description": "Displays custom regions from GeoJSON data.",
+  "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Google_Data_Studio_logo.svg",
+  "organizationUrl": "https://abc.com",
+  "packageUrl": "https://your-domain.com/ABC-GeoJSON-Map/",
+  "privacyPolicyUrl": "https://abc.com/privacy",
+  "termsOfServiceUrl": "https://abc.com/terms",
+  "resources": {
+    "js": [
+      "index.js"
+    ],
+    "css": [
+      "style.css"
+    ]
+  },
+  "supports": {
+    "dimensions": true,
+    "metrics": true
+  }
+}
