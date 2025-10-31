@@ -4,7 +4,7 @@
   "description": "Displays custom regions from GeoJSON data.",
   "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Google_Data_Studio_logo.svg",
   "organizationUrl": "https://abc.com",
-  "packageUrl": "https://your-domain.com/ABC-GeoJSON-Map/",
+  "packageUrl": "https://github.com/baljeets22/ABC-GeoJSON-Map/",
   "privacyPolicyUrl": "https://abc.com/privacy",
   "termsOfServiceUrl": "https://abc.com/terms",
   "resources": {
